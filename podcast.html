@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Podcast | Sam Quentzel</title>
-  <meta name="description" content="Sam Quentzel&#x27;s podcast thought piece on an industry trend. Episode in production.">
+  <meta name="description" content="Sam Quentzel&#x27;s podcast thought piece on an industry trend.">
   <meta name="author" content="Sam Quentzel">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Podcast | Sam Quentzel">
-  <meta property="og:description" content="Sam Quentzel&#x27;s podcast thought piece on an industry trend. Episode in production.">
+  <meta property="og:description" content="Sam Quentzel&#x27;s podcast thought piece on an industry trend.">
   <meta property="og:site_name" content="Sam Quentzel">
   <meta property="og:url" content="https://sammyq724.github.io/SamQuentzel/podcast.html">
   <meta property="og:image" content="https://sammyq724.github.io/SamQuentzel/assets/img/sam-quentzel-share.jpg?v=9dbd2cc588">
@@ -22,7 +22,7 @@
   <link rel="icon" href="assets/img/favicon.svg?v=ced84b6ec9" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/archivo-var.woff2?v=258a93fe93" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-serif-4-var.woff2?v=4c4d14ec9d" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css?v=3f75fafac1">
+  <link rel="stylesheet" href="assets/css/site.css?v=0dd65d14ce">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -58,39 +58,33 @@
 </div>
 
 <section class="wrap" aria-label="Podcast episode" style="padding-bottom: clamp(20px, 4vw, 48px);">
-  <article class="media-card">
 
-    <!-- ============================================================
-         PODCAST PLAYER
-         When the episode is published, replace the whole <div class="slot">
-         block below with ONE of these:
-
-         a) An audio file saved in assets/media/:
-            <audio controls preload="metadata" src="assets/media/podcast-episode.mp3"></audio>
-
-         b) A Spotify / Apple Podcasts / YouTube embed:
-            <iframe src="EMBED-URL" height="232" loading="lazy" title="Podcast episode by Sam Quentzel" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-
-         Then fill in the title, the summary and the episode notes below,
-         and run:  python3 tools/build.py
-         ============================================================ -->
-    <div class="slot">
-      <span class="slot-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21M8.5 21h7"/></svg>
-      </span>
-      <div>
-        <p class="meta">Episode in production</p>
-        <strong>Recording in progress</strong>
-        <span>The episode will be posted on this page.</span>
-        <div class="wave" aria-hidden="true">
-          <i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:100%"></i><i style="height:65%"></i><i style="height:35%"></i><i style="height:75%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:60%"></i><i style="height:25%"></i><i style="height:70%"></i><i style="height:45%"></i><i style="height:85%"></i><i style="height:55%"></i><i style="height:30%"></i><i style="height:65%"></i><i style="height:40%"></i>
-        </div>
-      </div>
+  <article class="media-card" id="part-1">
+    <video controls preload="metadata" playsinline poster="assets/media/podcast-part-1.jpg?v=cb41ca11b2" aria-label="Podcast, part 1 of 2">
+      <source src="assets/media/podcast-part-1.mp4?v=5ce3090adb" type="video/mp4">
+      <a href="assets/media/podcast-part-1.mp4?v=5ce3090adb">Download part 1</a>
+    </video>
+    <div class="media-body">
+      <p class="meta">Part 1 of 2 · Video · 9 min</p>
+      <h2>Part 1</h2>
     </div>
+  </article>
 
+  <article class="media-card" id="part-2">
+    <video controls preload="metadata" playsinline poster="assets/media/podcast-part-2.jpg?v=b8e33d15ed" aria-label="Podcast, part 2 of 2">
+      <source src="assets/media/podcast-part-2.mp4?v=bd1d8e687e" type="video/mp4">
+      <a href="assets/media/podcast-part-2.mp4?v=bd1d8e687e">Download part 2</a>
+    </video>
+    <div class="media-body">
+      <p class="meta">Part 2 of 2 · Video · 10 min</p>
+      <h2>Part 2</h2>
+    </div>
+  </article>
+
+  <article class="media-card">
     <div class="media-body">
       <h2>Episode details</h2>
-      <p class="pending">The episode title, a short summary, and the sources I cite will be posted here with the recording.</p>
+      <p class="pending">The episode title, a short summary, and the sources I cite will be posted here.</p>
     </div>
   </article>
 </section>

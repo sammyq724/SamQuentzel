@@ -300,6 +300,7 @@ main { display: block; }
 .wave { display: flex; align-items: center; justify-content: center; gap: 4px; height: 34px; margin-top: 16px; opacity: 0.55; }
 .wave i { display: block; width: 4px; border-radius: 2px; background: var(--mist); }
 .media-card audio, .media-card video, .media-card iframe { display: block; width: 100%; border: 0; }
+.media-card video { aspect-ratio: 16 / 9; height: auto; background: var(--ink); }
 .slot audio { max-width: 560px; margin-top: 4px; border-radius: 100px; }
 .writeup { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line); }
 .writeup h3 { margin-bottom: 10px; }
